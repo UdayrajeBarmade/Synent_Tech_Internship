@@ -30,6 +30,8 @@ A clean dataset with:
 No critical missing values
 Consistent data types
 Ready for analysis or modeling
+ 
+ 
  Task 2: Data Visualization
 
 Dataset: Iris Dataset
@@ -60,6 +62,8 @@ Pair Plot
 Clear visual separation of species
 Identification of most important features (petal length & width)
 Understanding of feature relationships
+ 
+ 
  Task 3: Exploratory Data Analysis (EDA)
 
 Dataset: Netflix Dataset
